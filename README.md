@@ -1,5 +1,9 @@
 # Farmland detection in satellite imagery
 
+![Python](https://img.shields.io/badge/Python-3.12-blue) ![PyTorch](https://img.shields.io/badge/PyTorch-2.8-ee4c2c) ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.19-ff6f00) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.7-f7931e) ![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-da5b0b) ![License](https://img.shields.io/badge/License-MIT-green)
+
+![Farmland detection](images/banner.svg)
+
 Binary image classification: does a 64×64 satellite tile show **agricultural** or **non-agricultural** land?
 
 The project compares the same CNN in **Keras** and **PyTorch**, then adds a small **Vision Transformer** on top of the CNN features to see whether global attention improves the result.
@@ -13,6 +17,10 @@ The project compares the same CNN in **Keras** and **PyTorch**, then adds a smal
 | [03_cnn_vit_hybrid](notebooks/03_cnn_vit_hybrid.ipynb) | Transformer encoder on a frozen CNN backbone |
 
 Shared code lives in [`src/`](src).
+
+## Architecture
+
+![Model architecture](images/architecture.svg)
 
 ## Design choices
 
@@ -46,3 +54,7 @@ data/images_dataSAT/
 ## Background
 
 This project grew out of the capstone of IBM's *AI Capstone Project with Deep Learning* course on Coursera, which also provides the dataset. The code here is a separate, reworked version; course notebooks and solutions are not included.
+
+## License
+
+My code is released under the MIT license, see [LICENSE](LICENSE). The license does not cover the dataset, which comes from the IBM course.

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-label="A 64 by 64 tile goes through four convolution blocks, then either a CNN head or a transformer encoder">
+  <rect width="1000" height="260" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <g stroke="#475569" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M160 130 H206"/>
+    <path d="M400 110 C440 110 430 66 476 66"/>
+    <path d="M400 150 C440 150 430 194 476 194"/>
+    <path d="M660 194 H706"/>
+    <path d="M870 194 H906"/>
+    <path d="M660 66 H906"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="30" y="94" width="130" height="72" rx="8" fill="#f1f5f9" stroke="#64748b"/>
+    <rect x="210" y="84" width="190" height="92" rx="8" fill="#ecfccb" stroke="#65a30d"/>
+    <rect x="480" y="34" width="180" height="64" rx="8" fill="#f1f5f9" stroke="#64748b"/>
+    <rect x="480" y="162" width="180" height="64" rx="8" fill="#fef3c7" stroke="#d97706"/>
+    <rect x="710" y="162" width="160" height="64" rx="8" fill="#e0e7ff" stroke="#6366f1"/>
+  </g>
+  <g fill="#f1f5f9" stroke="#64748b" stroke-width="2">
+    <circle cx="938" cy="66" r="28"/>
+    <circle cx="938" cy="194" r="28"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#0f172a" text-anchor="middle">
+    <text x="95" y="126" font-weight="600">Tile</text><text x="95" y="148">64×64 RGB</text>
+    <text x="305" y="124" font-weight="600">CNN backbone</text><text x="305" y="148">4 conv blocks</text>
+    <text x="570" y="62" font-weight="600">CNN head</text><text x="570" y="83">pooling + linear</text>
+    <text x="570" y="190" font-weight="600">16 tokens</text><text x="570" y="211">4×4 feature grid</text>
+    <text x="790" y="190" font-weight="600">Transformer</text><text x="790" y="211">3 encoder layers</text>
+    <text x="938" y="71">agri?</text>
+    <text x="938" y="199">agri?</text>
+    <text x="790" y="55" font-size="14" fill="#475569">baseline</text>
+    <text x="790" y="250" font-size="14" fill="#475569">hybrid (backbone frozen)</text>
+  </g>
+</svg>

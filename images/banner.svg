@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" role="img" aria-label="Illustration of satellite tiles with farmland and non-farmland">
+  <rect width="1000" height="240" rx="12" fill="#0f172a"/>
+  <defs>
+    <pattern id="rows" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <rect width="12" height="12" fill="#65a30d"/><rect width="5" height="12" fill="#3f6212"/>
+    </pattern>
+    <pattern id="crops" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#ca8a04"/><rect width="10" height="4" fill="#a16207"/>
+    </pattern>
+  </defs>
+  <g transform="translate(590 24)">
+    <rect width="120" height="92" fill="url(#rows)"/>
+    <rect x="124" width="120" height="92" fill="#475569"/>
+    <path d="M124 60 L244 20 M170 0 L190 92" stroke="#94a3b8" stroke-width="5" fill="none"/>
+    <rect x="248" width="120" height="92" fill="url(#crops)"/>
+    <rect y="96" width="120" height="96" fill="#1e3a8a"/>
+    <path d="M0 130 q30 -14 60 0 t60 0 M0 160 q30 -14 60 0 t60 0" stroke="#60a5fa" stroke-width="3" fill="none"/>
+    <rect x="124" y="96" width="120" height="96" fill="url(#crops)"/>
+    <rect x="248" y="96" width="120" height="96" fill="url(#rows)"/>
+    <rect x="124" y="96" width="120" height="96" fill="none" stroke="#f8fafc" stroke-width="4"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="48" y="104" font-size="40" font-weight="700" fill="#f8fafc">Farmland detection</text>
+    <text x="48" y="144" font-size="21" fill="#cbd5e1">Satellite imagery · CNN · Vision Transformer</text>
+    <text x="48" y="178" font-size="17" fill="#84cc16">Keras and PyTorch</text>
+  </g>
+</svg>
