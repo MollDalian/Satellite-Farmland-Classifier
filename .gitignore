@@ -1,0 +1,14 @@
+# Submitted course labs (copyrighted course material, keep local)
+/*.ipynb
+
+# Data and trained models
+data/
+images_dataSAT/
+models/
+*.keras
+*.pth
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
